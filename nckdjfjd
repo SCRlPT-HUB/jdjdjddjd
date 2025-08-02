@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/SCRlPT-HUB/GrowAGardenHub/refs/heads/main/TradeLagger
+loadstring(game:HttpGet("https://raw.githubusercontent.com/SCRlPT-HUB/GrowAGardenHub/refs/heads/main/TradeLagger"))()
